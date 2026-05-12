@@ -1,0 +1,10 @@
+{
+  "required_columns": {
+    "participant_id": "string",
+    "age": "integer",
+    "cohort": "string",
+    "pre_score": "float",
+    "post_score": "float",
+    "completed": "boolean"
+  }
+}

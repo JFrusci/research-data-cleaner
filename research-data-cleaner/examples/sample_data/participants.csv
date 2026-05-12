@@ -1,0 +1,6 @@
+Participant ID,Age,Cohort,Pre Score,Post Score,Completed
+P001,19,A,82.5,91.0,yes
+P002,20,A,78.0,85.5,true
+P003,,B,88.0,90.0,no
+P004,twenty-one,B,91.0,93.0,yes
+P002,20,A,78.0,85.5,true

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-data-cleaner"
+version = "0.1.0"
+description = "A lightweight CLI tool for cleaning and validating research datasets."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  {name = "Joseph Frusci"}
+]
+dependencies = [
+  "pandas>=2.0.0",
+  "openpyxl>=3.1.0"
+]
+
+[project.scripts]
+research-data-cleaner = "research_data_cleaner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
